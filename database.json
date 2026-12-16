@@ -6946,6 +6946,46 @@
       "description": "Когда автономные агенты начинают принимать решения на миллиарды долларов быстрее человека, у топ-менеджмента наступает паралич из-за невозможности проинтерпретировать логику ИИ. Бизнес теряет гибкость, пытаясь контролировать черные ящики устаревшими методами. Предложим архитектуру «мета-управления» и чек-лист для Совета директоров по аудиту автономных рисков.",
       "status": "approved",
       "used": false
+    },
+    {
+      "id": "topic_1797439388216",
+      "block": "Макроэкономика ИИ и управление капиталом",
+      "title": "Алгоритмический «Ржавый Пояс»: Как CFO пересчитать амортизацию активов в эпоху обесценивания классического CAPEX",
+      "description": "Классические модели амортизации серверов и корпоративного софта теряют актуальность, когда автономные агенты меняют технологический ландшафт за кварталы. Статья разбирает, как пересобрать финансовую модель предприятия, чтобы учесть «цифровой износ» инфраструктуры. Читатели получат фреймворк для переоценки балансовой стоимости ИИ-активов и защиты маржинальности.",
+      "status": "approved",
+      "used": false
+    },
+    {
+      "id": "topic_1797439388596",
+      "block": "Generative Engine Optimization (GEO) и ИИ-поисковики",
+      "title": "Эпистемологическое пиратство: Как защитить корпоративные сущности от синтетического подлога в ChatGPT Search",
+      "description": "Крупные игроки сталкиваются с тем, что ИИ-поисковики подменяют реальные характеристики бренда сгенерированными конкурентами нарративами. В материале анализируется экономический ущерб от потери контроля над цифровой онтологией в Perplexity и ChatGPT. Читателям будет предложен чек-лист аудита Knowledge Graph для превентивной защиты корпоративной правды.",
+      "status": "approved",
+      "used": false
+    },
+    {
+      "id": "topic_1797439388791",
+      "block": "Эволюция CRM",
+      "title": "Смерть воронки: Как Agentic CRM заменяет линейные продажи проактивным созданием спроса через ИИ-агентов",
+      "description": "Традиционная воронка продаж на базе исторических данных CRM больше не работает в мире, где автономные агенты клиента ведут переговоры первыми. Мы рассмотрим переход от ретроспективного анализа к предиктивной оркестрации спроса на лету. В финале — пошаговый план трансформации клиентских метрик в эпоху B2C2A.",
+      "status": "approved",
+      "used": false
+    },
+    {
+      "id": "topic_1797439388949",
+      "block": "Инфраструктурный суверенитет",
+      "title": "Теневой кремний и маржа: Почему переход с публичных LLM на суверенные SLM-фабрики возвращает контроль над CAPEX",
+      "description": "Аренда токенов у Big Tech незаметно сжигает операционную прибыль корпораций из-за скрытой инфляции запросов и мультипликаторов использования. Статья доказывает экономическую целесообразность развертывания специализированных локальных SLM в защищенном контуре. Представлен расчет окупаемости инвестиций в собственное железо и модели данных.",
+      "status": "approved",
+      "used": false
+    },
+    {
+      "id": "topic_1797439389214",
+      "block": "Макроэкономика ИИ и управление капиталом",
+      "title": "Когнитивный налог на лидерство: Как CEO управлять стратегическим параличом в эпоху непрозрачных ИИ-решений",
+      "description": "Когда ключевые решения принимаются автономными агентами «черного ящика», топ-менеджмент сталкивается с параличом воли и потерей контроля над стратегией. Статья исследует феномен управленческой слепоты и риски делегирования без надлежащей архитектуры валидации. Читатели получат матрицу ответственности C-level для безопасного масштабирования Agentic AI.",
+      "status": "approved",
+      "used": false
     }
   ],
   "posts": [
@@ -8249,84 +8289,6 @@
     }
   ],
   "logs": [
-    {
-      "timestamp": "2026-11-15T13:31:55.774Z",
-      "source": "Telegram",
-      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
-      "level": "error"
-    },
-    {
-      "timestamp": "2026-11-15T13:31:55.785Z",
-      "source": "System",
-      "message": "Added new topic: \"«Квантово-Устойчивый R&D»: Как суверенные SLM-контуры готовятся к пост-квантовой эпохе, обеспечивая долгосрочную безопасность IP и данных\" (Status: approved)",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-15T13:31:55.961Z",
-      "source": "Telegram",
-      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
-      "level": "error"
-    },
-    {
-      "timestamp": "2026-11-15T13:31:55.972Z",
-      "source": "System",
-      "message": "Added new topic: \"Алгоритмический Арбитраж: Как CFO капитализируют невидимые «серые зоны» ИИ-регулирования для создания новых потоков прибыли\" (Status: approved)",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-15T13:31:56.118Z",
-      "source": "Telegram",
-      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
-      "level": "error"
-    },
-    {
-      "timestamp": "2026-11-15T13:31:56.123Z",
-      "source": "CLI-Propose",
-      "message": "Successfully generated and proposed 5 topics to admin",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-15T16:01:17.260Z",
-      "source": "CLI-Drafting",
-      "message": "Running daily approved topic drafting...",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-15T16:01:17.269Z",
-      "source": "Gemini",
-      "message": "Initializing generation for: \"Культура «Цифровых Монахов»: Как суверенные R&D контуры выращивают элитных AI-инженеров и создают закрытые экосистемы фундаментальных открытий\" using gemini-2.5-flash",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-15T16:02:18.982Z",
-      "source": "System",
-      "message": "Created new post: \"Культура «Цифровых Монахов»: Как суверенные R&D контуры выращивают элитных AI-инженеров и создают закрытые экосистемы фундаментальных открытий\" (Status: draft)",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-15T16:02:19.489Z",
-      "source": "Telegram",
-      "message": "Failed to send draft to admin: 403: Forbidden: bot was blocked by the user",
-      "level": "error"
-    },
-    {
-      "timestamp": "2026-11-15T16:02:19.498Z",
-      "source": "Gemini",
-      "message": "Initializing generation for: \"Алгоритмический Страж Комплаенса: Как AI-нативная регуляция превращает соответствие в невидимый актив и новый рычаг конкуренции\" using gemini-2.5-flash",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-15T16:02:38.516Z",
-      "source": "System",
-      "message": "Created new post: \"Алгоритмический Страж Комплаенса: Как AI-нативная регуляция превращает соответствие в невидимый актив и новый рычаг конкуренции\" (Status: draft)",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-15T16:02:38.681Z",
-      "source": "Telegram",
-      "message": "Failed to send draft to admin: 403: Forbidden: bot was blocked by the user",
-      "level": "error"
-    },
     {
       "timestamp": "2026-11-15T16:02:38.689Z",
       "source": "CLI-Drafting",
@@ -11247,6 +11209,84 @@
       "timestamp": "2026-12-16T04:02:54.877Z",
       "source": "CLI-Drafting",
       "message": "Successfully auto-drafted and notified admin of 2 draft(s)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:02.312Z",
+      "source": "CLI-Propose",
+      "message": "Running daily topic proposal...",
+      "level": "info"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:02.323Z",
+      "source": "Gemini",
+      "message": "Generating 5 new expert topics...",
+      "level": "info"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:08.225Z",
+      "source": "System",
+      "message": "Added new topic: \"Алгоритмический «Ржавый Пояс»: Как CFO пересчитать амортизацию активов в эпоху обесценивания классического CAPEX\" (Status: approved)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:08.589Z",
+      "source": "Telegram",
+      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
+      "level": "error"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:08.606Z",
+      "source": "System",
+      "message": "Added new topic: \"Эпистемологическое пиратство: Как защитить корпоративные сущности от синтетического подлога в ChatGPT Search\" (Status: approved)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:08.784Z",
+      "source": "Telegram",
+      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
+      "level": "error"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:08.798Z",
+      "source": "System",
+      "message": "Added new topic: \"Смерть воронки: Как Agentic CRM заменяет линейные продажи проактивным созданием спроса через ИИ-агентов\" (Status: approved)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:08.941Z",
+      "source": "Telegram",
+      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
+      "level": "error"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:09.081Z",
+      "source": "System",
+      "message": "Added new topic: \"Теневой кремний и маржа: Почему переход с публичных LLM на суверенные SLM-фабрики возвращает контроль над CAPEX\" (Status: approved)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:09.207Z",
+      "source": "Telegram",
+      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
+      "level": "error"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:09.221Z",
+      "source": "System",
+      "message": "Added new topic: \"Когнитивный налог на лидерство: Как CEO управлять стратегическим параличом в эпоху непрозрачных ИИ-решений\" (Status: approved)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:09.342Z",
+      "source": "Telegram",
+      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
+      "level": "error"
+    },
+    {
+      "timestamp": "2026-12-16T16:43:09.348Z",
+      "source": "CLI-Propose",
+      "message": "Successfully generated and proposed 5 topics to admin",
       "level": "info"
     }
   ]
