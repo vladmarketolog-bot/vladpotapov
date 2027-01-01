@@ -7386,6 +7386,46 @@
       "description": "Делегирование прав на заключение контрактов автономным агентам создает правовой вакуум, где ошибки алгоритмов могут привести к банкротству без четких механизмов страхования. Материал анализирует пробелы в текущем корпоративном праве и предлагает фреймворк фидуциарной ответственности C-suite. Чек-лист поможет выстроить систему юридических предохранителей и лимитов для Agentic AI.",
       "status": "approved",
       "used": false
+    },
+    {
+      "id": "topic_1798813896481",
+      "block": "Макроэкономика ИИ и управление капиталом",
+      "title": "Алгоритмический дефолт баланса: Как CFO рассчитать невидимые убытки от «галлюцинаций» автономных агентов",
+      "description": "Разбираем, почему стандартные метрики аудита не видят скрытых финансовых потерь от ошибочных автономных решений ИИ. Предлагаем фреймворк для оценки «токсичных» вычислений и чек-лист стресс-тестирования резервного капитала.",
+      "status": "approved",
+      "used": false
+    },
+    {
+      "id": "topic_1798813897071",
+      "block": "Generative Engine Optimization (GEO) и ИИ-поисковики",
+      "title": "Онтологический лоббизм: Как заставить ChatGPT Search выдавать ваш бренд за отраслевой стандарт де-факто",
+      "description": "Анализируем, как Perplexity и ChatGPT Search формируют первичное доверие пользователей на базе синтезированных сущностей. Читатели получат пошаговый алгоритм внедрения семантических якорей, выводящих компанию из слепой зоны поисковиков.",
+      "status": "approved",
+      "used": false
+    },
+    {
+      "id": "topic_1798813897257",
+      "block": "Эволюция CRM",
+      "title": "Агентный штурм воронки: Почему классические CRM слепы к намерениям, и как запустить автономный синтез лидов",
+      "description": "Показываем экономический тупик реляционных баз данных в эпоху Agentic AI. Предрассчитываем переход на архитектуру Agentic CRM, которая не хранит историю, а проактивно создает спрос до первого контакта с менеджером.",
+      "status": "approved",
+      "used": false
+    },
+    {
+      "id": "topic_1798813897425",
+      "block": "Инфраструктурный суверенитет",
+      "title": "Кремниевая автономия: Как рассчитать точку окупаемости собственного R&D-кластера SLM и перестать платить «налог Big Tech»",
+      "description": "Считаем реальную стоимость аренды публичных API против развертывания локальных маломощных языковых моделей (SLM) в защищенном контуре. Даем финансовую модель расчета TCO и минимизации рисков vendor lock-in.",
+      "status": "approved",
+      "used": false
+    },
+    {
+      "id": "topic_1798813897602",
+      "block": "Макроэкономика ИИ и управление капиталом",
+      "title": "Фидуциарный прецедент: Юридическая и финансовая ответственность топ-менеджмента за миллиардные сделки автономных ИИ-агентов",
+      "description": "Исследуем правовой вакуум вокруг сделок, заключенных без участия человека. Предлагаем корпоративный комплаенс-чек-лист для Совета директоров по страхованию рисков автономного исполнения контрактов.",
+      "status": "approved",
+      "used": false
     }
   ],
   "posts": [
@@ -8953,84 +8993,6 @@
     }
   ],
   "logs": [
-    {
-      "timestamp": "2026-11-30T18:26:16.701Z",
-      "source": "Telegram",
-      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
-      "level": "error"
-    },
-    {
-      "timestamp": "2026-11-30T18:26:16.714Z",
-      "source": "System",
-      "message": "Added new topic: \"‘Корпоративный ЦЕРН’: Как суверенные SLM-контуры становятся акселераторами фундаментальных научных открытий и генерируют триллионы в новых индустриях\" (Status: approved)",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-30T18:26:16.878Z",
-      "source": "Telegram",
-      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
-      "level": "error"
-    },
-    {
-      "timestamp": "2026-11-30T18:26:16.892Z",
-      "source": "System",
-      "message": "Added new topic: \"‘Корпоративный Дрейф’: Как автономные ИИ-агенты незаметно переписывают миссию компании и требуют новой архитектуры ‘мета-Governance’ для CEO\" (Status: approved)",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-30T18:26:17.014Z",
-      "source": "Telegram",
-      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
-      "level": "error"
-    },
-    {
-      "timestamp": "2026-11-30T18:26:17.021Z",
-      "source": "CLI-Propose",
-      "message": "Successfully generated and proposed 5 topics to admin",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-30T21:54:26.017Z",
-      "source": "CLI-Drafting",
-      "message": "Running daily approved topic drafting...",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-30T21:54:26.029Z",
-      "source": "Gemini",
-      "message": "Initializing generation for: \"«Архитектура «Человеческого Трения»: Как CEO проектируют стратегические точки человеческого взаимодействия в гиперперсонализированном клиентском пути ИИ-агентов для сохранения LTV»\" using gemini-2.5-flash",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-30T21:54:40.230Z",
-      "source": "System",
-      "message": "Created new post: \"«Архитектура «Человеческого Трения»: Как CEO проектируют стратегические точки человеческого взаимодействия в гиперперсонализированном клиентском пути ИИ-агентов для сохранения LTV»\" (Status: draft)",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-30T21:54:40.607Z",
-      "source": "Telegram",
-      "message": "Failed to send draft to admin: 400: Bad Request: can't parse entities: Can't find end tag corresponding to start tag \"b\"",
-      "level": "error"
-    },
-    {
-      "timestamp": "2026-11-30T21:54:40.615Z",
-      "source": "Gemini",
-      "message": "Initializing generation for: \"«Суверенный «Интеллектуальный Инкубатор»: Как локальные SLM-контуры превращают капитальные затраты в фабрику патентуемых технологий, новых бизнес-моделей и стратегическое IP-преимущество»\" using gemini-2.5-flash",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-30T21:54:54.089Z",
-      "source": "System",
-      "message": "Created new post: \"«Суверенный «Интеллектуальный Инкубатор»: Как локальные SLM-контуры превращают капитальные затраты в фабрику патентуемых технологий, новых бизнес-моделей и стратегическое IP-преимущество»\" (Status: draft)",
-      "level": "info"
-    },
-    {
-      "timestamp": "2026-11-30T21:54:54.223Z",
-      "source": "Telegram",
-      "message": "Failed to send draft to admin: 403: Forbidden: bot was blocked by the user",
-      "level": "error"
-    },
     {
       "timestamp": "2026-11-30T21:54:54.231Z",
       "source": "CLI-Drafting",
@@ -11951,6 +11913,84 @@
       "timestamp": "2026-12-31T16:56:59.813Z",
       "source": "CLI-Drafting",
       "message": "Successfully auto-drafted and notified admin of 2 draft(s)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:32.182Z",
+      "source": "CLI-Propose",
+      "message": "Running daily topic proposal...",
+      "level": "info"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:32.191Z",
+      "source": "Gemini",
+      "message": "Generating 5 new expert topics...",
+      "level": "info"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:36.492Z",
+      "source": "System",
+      "message": "Added new topic: \"Алгоритмический дефолт баланса: Как CFO рассчитать невидимые убытки от «галлюцинаций» автономных агентов\" (Status: approved)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:37.064Z",
+      "source": "Telegram",
+      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
+      "level": "error"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:37.078Z",
+      "source": "System",
+      "message": "Added new topic: \"Онтологический лоббизм: Как заставить ChatGPT Search выдавать ваш бренд за отраслевой стандарт де-факто\" (Status: approved)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:37.251Z",
+      "source": "Telegram",
+      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
+      "level": "error"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:37.263Z",
+      "source": "System",
+      "message": "Added new topic: \"Агентный штурм воронки: Почему классические CRM слепы к намерениям, и как запустить автономный синтез лидов\" (Status: approved)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:37.419Z",
+      "source": "Telegram",
+      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
+      "level": "error"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:37.432Z",
+      "source": "System",
+      "message": "Added new topic: \"Кремниевая автономия: Как рассчитать точку окупаемости собственного R&D-кластера SLM и перестать платить «налог Big Tech»\" (Status: approved)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:37.597Z",
+      "source": "Telegram",
+      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
+      "level": "error"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:37.609Z",
+      "source": "System",
+      "message": "Added new topic: \"Фидуциарный прецедент: Юридическая и финансовая ответственность топ-менеджмента за миллиардные сделки автономных ИИ-агентов\" (Status: approved)",
+      "level": "info"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:37.762Z",
+      "source": "Telegram",
+      "message": "Failed to send topic to admin: 403: Forbidden: bot was blocked by the user",
+      "level": "error"
+    },
+    {
+      "timestamp": "2027-01-01T14:31:37.768Z",
+      "source": "CLI-Propose",
+      "message": "Successfully generated and proposed 5 topics to admin",
       "level": "info"
     }
   ]
